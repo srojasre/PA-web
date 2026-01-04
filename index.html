@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PARAGON ARMAMENTS | SECURE GATEWAY</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="crt">
+
+    <div id="loader">
+        <div class="text-2xl text-red-500 mb-4 animate-pulse">ESTABLISHING SECURE CONNECTION...</div>
+        <div class="w-64 h-2 bg-gray-900 border border-gray-700">
+            <div id="progress-bar" class="h-full bg-white w-0"></div>
+        </div>
+        <div class="mt-2 text-xs text-gray-500 font-mono">ENCRYPTION: AES-256-GCM // NODE: [REDACTED]</div>
+    </div>
+
+    <div id="vanta-bg"></div>
+
+    <main class="relative z-10 p-4 md:p-10 max-w-7xl mx-auto">
+        
+        <header class="flex justify-between items-end border-b border-gray-800 pb-4 mb-12 opacity-0">
+            <div>
+                <h1 class="text-5xl md:text-7xl font-bold uppercase tracking-tighter" style="font-family: 'Rajdhani', sans-serif;" data-value="PARAGON ARMAMENTS">
+                    PARAGON <span class="text-transparent bg-clip-text bg-gradient-to-r from-gray-100 to-gray-600">ARMAMENTS</span>
+                </h1>
+                <p class="text-sm tracking-[0.5em] mt-2 text-gray-400">REFINED AIR. REFINED WARFARE. REFINED FUTURE.</p>
+            </div>
+            <div class="text-right hidden md:block">
+                <div class="text-xs text-gray-500">CLIENT_ID: <span class="text-white">GUEST_GOC_AUTH</span></div>
+                <div class="text-xs text-gray-500">STATUS: <span style="color:var(--accent)">CONNECTED</span></div>
+                <div class="text-xs text-gray-500">DATE: <span id="date-display">2026-01-03</span></div>
+            </div>
+        </header>
+
+        <section class="grid grid-cols-1 md:grid-cols-12 gap-8 mb-20">
+            <div class="md:col-span-8">
+                <div class="border-tech p-6 bg-black/50 backdrop-blur-sm">
+                    <h2 class="text-2xl mb-4 text-gray-400" data-value="// MISSION STATEMENT">// MISSION STATEMENT</h2>
+                    <p class="text-lg md:text-xl leading-relaxed typing-effect">
+                        Paragon Armaments is the result of the <span class="redacted">Prometheus Labs</span> collapse. We deliver next-generation weaponry, defense systems, and tactical support solutions. 
+                        <br><br>
+                        We view anomalies not as scientific curiosities, but as <strong class="text-white">resources for development</strong>. Our goal is simple: <span style="color:var(--accent)">World Peace Through Power.</span>
+                    </p>
+                </div>
+            </div>
+            <div class="md:col-span-4 flex flex-col justify-end">
+                <div class="border border-gray-800 p-4 text-xs text-gray-500">
+                    <p>> AUTH_LEVEL: LOW</p>
+                    <p>> REGION: SITE-416 "THE LEVIATHAN"</p>
+                    <p>> CONTRACT: FOUNDATION / GOC</p>
+                    <p>> LAST_UPDATE: 01/01/2026</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="mb-20">
+            <div class="flex items-center mb-8">
+                <div class="h-px bg-gray-700 flex-grow"></div>
+                <h2 class="mx-4 text-3xl font-bold uppercase" data-value="R&D Catalog">R&D Catalog</h2>
+                <div class="h-px bg-gray-700 flex-grow"></div>
+            </div>
+                <!-- Card 1 SERGIO RECUERDA BORRAR ESTE COMENTARIO -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-gray-900/40 p-6 border border-gray-800 hover:border-white transition duration-300 tilt-card group">
+                    <div class="text-xs text-gray-500 mb-2">PRODUCT_ID: 001-RA</div>
+                    <h3 class="text-2xl font-bold mb-2 group-hover:text-[var(--accent)] transition">REFINED AIR™</h3>
+                    <p class="text-sm text-gray-300 mb-4">Performance-enhancing gas substitute for oxygen. Increases stamina and cognitive function in combat scenarios.</p>
+                    <ul class="text-xs list-disc list-inside text-gray-500 space-y-1">
+                        <li>Oxygen Replacement</li>
+                        <li>Combat Stimulant</li>
+                        <li>Side Effects: <span class="redacted">Addiction</span></li>
+                    </ul>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-gray-900/40 p-6 border border-gray-800 hover:border-white transition duration-300 tilt-card group">
+                    <div class="text-xs text-gray-500 mb-2">PRODUCT_ID: 002-CS</div>
+                    <h3 class="text-2xl font-bold mb-2 group-hover:text-[var(--accent)] transition">COGNITIVE SHIELDING</h3>
+                    <p class="text-sm text-gray-300 mb-4">Advanced helmets and implants designed to resist cognitohazards and memetic agents.</p>
+                    <ul class="text-xs list-disc list-inside text-gray-500 space-y-1">
+                        <li>Memetic Firewall</li>
+                        <li>Auditory Dampeners</li>
+                        <li>Tested on SCP-[REDACTED]</li>
+                    </ul>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-gray-900/40 p-6 border border-gray-800 hover:border-white transition duration-300 tilt-card group">
+                    <div class="text-xs text-gray-500 mb-2">PRODUCT_ID: 003-BW</div>
+                    <h3 class="text-2xl font-bold mb-2 group-hover:text-[var(--accent)] transition">BIO-WEAPONRY</h3>
+                    <p class="text-sm text-gray-300 mb-4">Pharmaceuticals and biological agents engineered to recontain anomalies or neutralize hostile threats.</p>
+                    <ul class="text-xs list-disc list-inside text-gray-500 space-y-1">
+                        <li>Viral Vectors</li>
+                        <li>Strength Enhancers</li>
+                        <li>Anomalous Alloys</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- bro amo copilot me autompleta todo -->
+        <section class="grid grid-cols-1 md:grid-cols-2 gap-10 mb-20 items-center">
+            <div class="order-2 md:order-1">
+                <h2 class="text-4xl font-bold mb-6" data-value="PRIVATE SECURITY">PRIVATE SECURITY <span class="text-xs border border-white px-2 py-1 align-top ml-2">HIREABLE</span></h2>
+                <blockquote class="border-l-2 border-[var(--accent)] pl-4 italic text-gray-400 mb-6">
+                    "Silence. Security. Superiority."
+                </blockquote>
+                <p class="mb-4">
+                    Our Private Security (PS) division operates under strict discipline. We provide convoy escorts, VIP protection.
+                </p>
+                <div class="grid grid-cols-2 gap-4 mt-6">
+                    <div class="bg-gray-800/30 p-3">
+                        <div class="text-xs text-gray-500">UNIT TYPE</div>
+                        <div class="font-bold">Heavy Response</div>
+                    </div>
+                    <div class="bg-gray-800/30 p-3">
+                        <div class="text-xs text-gray-500">ARMOR</div>
+                        <div class="font-bold">Reactive / Exo</div>
+                    </div>
+                    <div class="bg-gray-800/30 p-3">
+                        <div class="text-xs text-gray-500">ROE</div>
+                        <div class="font-bold">Adaptive</div>
+                    </div>
+                    <div class="bg-gray-800/30 p-3">
+                        <div class="text-xs text-gray-500">DEPLOYMENT</div>
+                        <div class="font-bold">Global</div>
+                    </div>
+                </div>
+            </div>
+            <div class="order-1 md:order-2 h-64 md:h-full relative border-tech flex items-center justify-center bg-black">
+                <pre class="text-[10px] md:text-xs leading-none text-gray-600 select-none">
+       .---.
+      /_____\
+      ( '.' )   PARAGON
+       \_-_/_   SECURITY
+     .-"'   "'-.
+    /  /     \  \ 
+   |  |       |  |
+   |  |       |  |
+                </pre>
+                <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent"></div>
+            </div>
+        </section>
+
+        <footer class="border-t border-gray-800 pt-8 pb-16 flex flex-col md:flex-row justify-between items-start md:items-center text-xs text-gray-600">
+            <div>
+                <p>&copy; 2026 PARAGON ARMAMENTS. ALL RIGHTS RESERVED.</p>
+                <p class="mt-1">INTERNAL USE ONLY. UNAUTHORIZED ACCESS IS A TERMINABLE OFFENSE.</p>
+            </div>
+            <div class="mt-4 md:mt-0 flex space-x-6">
+                <a href="#" class="hover:text-white transition">NDA POLICY</a>
+                <a href="#" class="hover:text-white transition">ENCRYPTED MAIL</a>
+                <a href="#" class="hover:text-red-500 transition font-bold">[!] TERMINATE CONNECTION</a>
+            </div>
+        </footer>
+
+    </main>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanta/0.5.24/vanta.net.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
